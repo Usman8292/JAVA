@@ -1,0 +1,28 @@
+GUI(graphical user interface): GUI in Java stands for Graphical User Interface.
+
+It is a way of interacting with a program using visual components instead of text commands. These components include things like:
+
+Buttons
+Text fields
+Windows
+Menus
+Checkboxes
+Simple idea:
+
+Instead of typing commands, the user can click, drag, or select options on the screen.
+
+In Java:
+
+Java provides libraries to create GUI applications, mainly:
+
+AWT (Abstract Window Toolkit) – older, basic components
+Swing – more advanced and widely used
+JavaFX – modern GUI framework with better design features
+Example:
+
+A calculator with buttons (0–9, +, -, =) is a GUI application.
+
+Why GUI is used:
+Makes applications user-friendly
+Easier to use than command-line programs
+Provides a better user experience

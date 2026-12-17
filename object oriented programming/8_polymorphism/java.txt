@@ -1,0 +1,8 @@
+whenever a thing or a object exist in multiple forms(more then one forms).
+
+why do we need polymorphism in Java
+Polymorphism is a core principle of object-oriented programming that allows you to write flexible, reusable, and maintainable code by enabling a single interface to be used for multiple underlying forms. It allows objects of different classes that share a common superclass or implement a common interface to be treated uniformly.
+
+---- Types of polymoorphism
+1_runtime Polymorphism(method overiding) or dynamic binding, late binding(runt)
+2_compile time(method overloading) or static binding, early binding(compile time )

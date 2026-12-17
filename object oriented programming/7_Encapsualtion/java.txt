@@ -1,0 +1,1 @@
+Encapsulation-- It is a process of wrapping attributes (data memebers/instance variables) and behaviour(methods) together into a single unit.

@@ -1,0 +1,69 @@
+What is multithreading
+Multithreading is a programming concept in which multiple threads run concurrently within a single process to perform different tasks at the same time.
+
+Simple definition
+👉 Multithreading allows a program to do more than one task simultaneously.
+
+What is a thread?
+A thread is the smallest unit of execution.
+
+A process can have multiple threads sharing the same memory.
+
+Why multithreading is used
+⚡ Faster execution
+
+💻 Better CPU utilization
+
+🎯 Improved application performance
+
+🧠 Allows background tasks (e.g., downloading + user interaction)
+
+Example (real life)
+In a music app:
+
+One thread plays music 🎵
+
+Another thread downloads the next song ⬇️
+
+Another handles user input 👆
+
+---types of multithreading to implement---
+There are two ways
+1-- using runable interface
+2-- using thread class
+
+-- we make child object and parent refrence.
+
+
+2_next topic -- Thread states
+1_new state
+2_Runnable state
+3_Not runnable state
+4_Dead state
+
+🔹 Easy Real-Life Example 🚦
+
+New → Car is made 🚗
+
+Runnable → Car is on the road
+
+Not Runnable → Red signal ⛔
+
+Dead → Journey finished 🏁
+
+
+Thread Priority in Java
+
+Thread priority in Java is a number that tells the thread scheduler which thread should be given more CPU time compared to others.
+
+👉 Higher priority → more chance to execute first
+👉 Lower priority → less chance to execute
+
+Priority Range in Java
+
+Java defines priorities from 1 to 10:
+
+Priority Constant	Value
+Thread.MIN_PRIORITY	1
+Thread.NORM_PRIORITY (default)	5
+Thread.MAX_PRIORITY	10

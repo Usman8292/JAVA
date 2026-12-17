@@ -1,0 +1,16 @@
+A constructor is a special method in Java that is automatically called when an object is created.
+constructor-- if the name of class and the name of function is same then we do not need for calling function and just after object the  conctructor gonig on.
+-- and we can say just make a object he call itself 
+there are two types of constructor
+1--Default, parameterised (int a , int b)
+
+2--parameterised constructor -> A constructor which has  specific number of parameters is called parameterisd constructor
+3--constructor overloading-> constructor overloaing  is a feature in oops where a class has multiple constructor with different parameters lists.each constrctors initalizes the object in the different way.
+
+1_question-- student
+2_question-- car
+3_question-- Rectangle
+4_question-- Employee
+5_question-- Bank
+
+

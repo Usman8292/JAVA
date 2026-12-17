@@ -1,0 +1,7 @@
+Abstraction-- A abstraction is a process which hiding the unnecessary details and show only importnt feature of an object.
+-- Real life example-- when you drive a car , you only use  steering , break and acceletor.
+you do not know the internal engine working
+
+
+question -- why are we need of abstract class in java
+Ans-- An abstract class is used when we want to define a common structure (rules) for subclasses but don’t want to provide full implementation.

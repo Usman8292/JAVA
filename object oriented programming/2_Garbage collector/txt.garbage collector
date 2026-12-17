@@ -1,0 +1,8 @@
+Garbage collector-- means It is a machenism which delate the unreferenced object (we can say deallocate)
+OR-- It is the automatic process of identifying and removing unused objects from heap memory to free space.
+
+
+Method Overloading:
+Defining multiple methods with the same name in the same class but with different parameters
+Method Overriding:When a subclass provides a specific implementation for a method that is already defined in its parent class, it is called method overriding. The overridden method in the subclass must have the same name, parameters, and return type as the method in the parent class.
+Function name same and also argument same

@@ -1,0 +1,19 @@
+interface -- it is same as abstract , it is not make object but in interface by defaut the variables have public , so it is already public and it is not need to write static because it is alredy static .
+And the data is to be final means we cannot chanage the data.
+
+interface ----->>>> implements
+abstract ------>>>> extends
+
+we can achieve multiple inheritance using interface otherwise not.
+
+---Working of Interface (How it works)
+
+An interface is declared using the interface keyword.
+
+Methods in an interface are public and abstract by default.
+
+A class uses the implements keyword to implement an interface.
+
+The class must provide implementations for all interface methods.
+
+Interface supports multiple inheritance in Java.

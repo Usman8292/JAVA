@@ -1,0 +1,77 @@
+Java Threads
+Last Updated : 13 Dec, 2025
+A Java thread is the smallest unit of execution within a program. It is a lightweight subprocess that runs independently but shares the same memory space as the process, allowing multiple tasks to execute concurrently.
+
+Create Threads in Java
+We can create threads in java using two ways
+
+Thread
+Thread-Creation
+Extending Thread Class
+Implementing a Runnable interface
+1. By Extending Thread Class 
+Create a class that extends Thread. Override the run() method, this is where you put the code that the thread should execute. Then create an object of your class and call the start() method. This will internally call run() in a new thread.
+
+
+
+
+import java.io.*;
+import java.util.*;
+​
+class MyThread extends Thread{
+    
+    // initiated run method for Thread
+    public void run(){
+        
+        String str = "Thread Started Running...";
+        System.out.println(str);
+    }
+}
+​
+public class Geeks{
+    
+    public static void main(String args[]){
+        
+        MyThread t1 = new MyThread();
+        t1.start();
+    }
+}
+
+Output
+Thread Started Running...
+2. Using Runnable Interface
+Create a class that implements Runnable. Override the run() method, this contains the code for the thread. Then create a Thread object, pass your Runnable object to it and call start().
+
+
+
+
+import java.io.*;
+import java.util.*;
+​
+class MyThread implements Runnable{
+    
+    // Method to start Thread
+    public void run(){
+        
+        String str = "Thread is Running Successfully";
+        System.out.println(str);
+    }
+​
+}
+​
+public class Geeks{
+    
+    public static void main(String[] args){
+        
+        MyThread g1 = new MyThread();
+      
+        // initializing Thread Object
+        Thread t1 = new Thread(g1);
+        
+        // Running Thread
+        t1.start();
+    }
+}
+
+Output
+Thread is Running Successfully
